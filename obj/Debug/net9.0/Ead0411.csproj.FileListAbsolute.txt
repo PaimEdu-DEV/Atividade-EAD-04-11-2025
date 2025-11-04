@@ -1,0 +1,14 @@
+C:\Users\epaim\OneDrive\Documentos\Ead0411\bin\Debug\net9.0\Ead0411.exe
+C:\Users\epaim\OneDrive\Documentos\Ead0411\bin\Debug\net9.0\Ead0411.deps.json
+C:\Users\epaim\OneDrive\Documentos\Ead0411\bin\Debug\net9.0\Ead0411.runtimeconfig.json
+C:\Users\epaim\OneDrive\Documentos\Ead0411\bin\Debug\net9.0\Ead0411.dll
+C:\Users\epaim\OneDrive\Documentos\Ead0411\bin\Debug\net9.0\Ead0411.pdb
+C:\Users\epaim\OneDrive\Documentos\Ead0411\obj\Debug\net9.0\Ead0411.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\epaim\OneDrive\Documentos\Ead0411\obj\Debug\net9.0\Ead0411.AssemblyInfoInputs.cache
+C:\Users\epaim\OneDrive\Documentos\Ead0411\obj\Debug\net9.0\Ead0411.AssemblyInfo.cs
+C:\Users\epaim\OneDrive\Documentos\Ead0411\obj\Debug\net9.0\Ead0411.csproj.CoreCompileInputs.cache
+C:\Users\epaim\OneDrive\Documentos\Ead0411\obj\Debug\net9.0\Ead0411.dll
+C:\Users\epaim\OneDrive\Documentos\Ead0411\obj\Debug\net9.0\refint\Ead0411.dll
+C:\Users\epaim\OneDrive\Documentos\Ead0411\obj\Debug\net9.0\Ead0411.pdb
+C:\Users\epaim\OneDrive\Documentos\Ead0411\obj\Debug\net9.0\Ead0411.genruntimeconfig.cache
+C:\Users\epaim\OneDrive\Documentos\Ead0411\obj\Debug\net9.0\ref\Ead0411.dll
