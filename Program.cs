@@ -1,24 +1,23 @@
-﻿// Cola isso no teu Program.cs
-
+﻿
 using System;
 
 namespace RevisaoAula
 {
-    // A classe principal do exemplo
+
     public class BankAccount
     {
-        // Propriedades (Características)
+
         public string Name { get; }
         public decimal Balance { get; private set; }
 
-        // Construtor (Método para criar a conta)
+
         public BankAccount(string name, decimal initialBalance)
         {
             this.Name = name;
             this.Balance = initialBalance;
         }
 
-        // Método (Comportamento)
+
         public void MakeDeposit(decimal amount)
         {
             if (amount <= 0)
@@ -34,7 +33,7 @@ namespace RevisaoAula
         }
     }
 
-    // O programa principal que "roda" o exemplo
+
     class Program
     {
         static void Main(string[] args)
